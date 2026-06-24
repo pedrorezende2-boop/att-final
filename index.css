@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Frenchy Design System Color Palette */
+  --color-frenchy-bg: #080616;
+  --color-frenchy-surface: #141122;
+  --color-frenchy-surface-container: #201d2f;
+  --color-frenchy-surface-elevated: #1a1953;
+  --color-frenchy-primary: #2f2fe4;
+  --color-frenchy-primary-hover: #162e93;
+  --color-frenchy-primary-dim: #c0c1ff;
+  --color-frenchy-border-subtle: rgba(47, 47, 228, 0.2); /* #2F2FE433 */
+  --color-frenchy-muted: #9ca3af;
+}
+
+/* Base custom styles to guarantee professional layouts and nice scrollbars */
+body {
+  background-color: #080616;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar for desktop views to feel like a high-end mobile app */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080616;
+}
+::-webkit-scrollbar-thumb {
+  background: #201d2f;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2f2fe4;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Animations that look ultra snappy precisely matching the design system guidelines */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 4px rgba(47, 47, 228, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 12px rgba(47, 47, 228, 0.6);
+  }
+}
+.glow-primary {
+  animation: pulseGlow 3s infinite ease-in-out;
+}

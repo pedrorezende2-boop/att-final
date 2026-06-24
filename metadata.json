@@ -1,0 +1,6 @@
+{
+  "name": "frenchy",
+  "description": "A dark-mode microblogging platform featuring high information density, trends, profile pages, notifications, and interactive real-time posting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
